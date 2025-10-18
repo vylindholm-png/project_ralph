@@ -1,0 +1,152 @@
+
+body {
+    background-color: #fff8f0;
+    color: #333;
+    line-height: 1.6;
+    
+}
+html{
+    scroll-behavior: smooth;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+header {
+    background-color: #f8b400;
+    text-align: center;
+    padding: 2rem 1rem;
+    color: #fff;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+
+nav {
+    background-color: #f1a10a;
+}
+nav img{
+    margin-top: 30px;
+    margin-bottom: 0px;
+    margin-left: 24px;
+    border-radius: 80px;
+    width: 50px;
+    height: 50px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0.8rem;
+}
+
+nav ul li {
+    margin: 0 1.2rem;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    background: url("sha3.jpeg") center/cover no-repeat;
+    color: white;
+    text-shadow: 1px 1px 3px #000;
+}
+
+.hero .cas {
+    display: inline-block;
+    background-color: #f8b400;
+    color: #fff;
+    padding: 0.7rem 1.5rem;
+    margin-top: 1rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero .cas:hover {
+    background-color: #ffcd58;
+}
+
+.menu {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+.menu h2{
+    display: inline-block;
+    background-color: #ffcd58;
+    padding: 1rem 0.5rem;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+
+}
+
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.menu-item {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 300px;
+    padding: 1rem;
+    transition: transform 0.3s;
+}
+
+.menu-item:hover {
+    transform: scale(1.05);
+}
+
+.menu-item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.menu-item h3 {
+    margin-top: 0.8rem;
+    color: #f8b400;
+}
+
+.about {
+    background-color: #fff3e0;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.contact {
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+
+footer {
+    background-color: #f8b400;
+    text-align: center;
+    color: #fff;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
